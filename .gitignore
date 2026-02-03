@@ -1,0 +1,90 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Testing
+coverage/
+.nyc_output
+
+# Builds
+build/
+dist/
+.next/
+.nuxt/
+out/
+
+# Environment
+.env*.local
+.env*.backup
+.env.local
+.env.production
+.env.test
+.env.development
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+lib-cov/
+
+# Debug log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary folders
+tmp/
+temp/
+
+# System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+ehthumbs.db
+Thumbs.db
+
+# Compiled JS output and source maps
+public/build/
+src/**/*.js
+src/**/*.js.map
+src/**/*.ts
+src/**/*.ts.map
+
+# Next.js
+.next/
+out/
+.cache/
+.svelte-kit/
+.craft/
+vercel.json
+netlify/
+
+# Package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Typescript
+tsconfig.tsbuildinfo
+tsconfig.json.backup
+*.tsbuildinfo

@@ -1,0 +1,26 @@
+{
+  "iconLibrary": "lucide-react",
+  "iconMap": {
+    "code": "Code",
+    "code-square": "CodeSquare",
+    "braces": "Braces",
+    "database": "Database",
+    "shuffle": "Shuffle",
+    "link": "Link",
+    "shield": "Shield",
+    "lock": "Lock",
+    "zap": "Zap",
+    "list": "List",
+    "hash": "Hash",
+    "palette": "Palette",
+    "globe": "Globe",
+    "heart": "Heart",
+    "settings": "Settings",
+    "mail": "Mail",
+    "calculator": "Calculator",
+    "trending-up": "TrendingUp",
+    "info": "Info",
+    "smile": "Smile"
+  },
+  "fallbackIcon": "Wrench"
+}

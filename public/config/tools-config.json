@@ -1,0 +1,734 @@
+{
+  "tools": [
+    {
+      "id": "json-formatter",
+      "slug": "json-formatter",
+      "name": "JSON Formatter",
+      "subCategoryId": "code-tools",
+      "description": "Format, validate, and minify JSON code online",
+      "keywords": ["json", "formatter", "beautify", "minify", "validate"],
+      "tips": "Paste your JSON code and click Format to beautify or minify it. You can also download or copy the result.",
+      "examples": [
+        {
+          "input": "{\"name\":\"John\",\"age\":30}",
+          "output": "{\n  \"name\": \"John\",\n  \"age\": 30\n}"
+        }
+      ],
+      "icon": "braces",
+      "color": "#F59E0B",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter JSON code here...",
+        "label": "JSON Input",
+        "rows": 10
+      },
+      "optionsConfig": [
+        {
+          "id": "indent",
+          "type": "number",
+          "default": 2,
+          "min": 1,
+          "max": 8,
+          "label": "Indent Size"
+        },
+        {
+          "id": "minify",
+          "type": "boolean",
+          "default": false,
+          "label": "Minify (remove whitespace)"
+        }
+      ],
+      "apiEndpoint": "/api/code-tools/json-formatter"
+    },
+    {
+      "id": "sql-formatter",
+      "slug": "sql-formatter",
+      "name": "SQL Formatter",
+      "subCategoryId": "code-tools",
+      "description": "Format and compress SQL queries online",
+      "keywords": ["sql", "formatter", "compress", "beautify"],
+      "tips": "Paste your SQL code to format or compress it. Supports SELECT, INSERT, UPDATE, DELETE statements.",
+      "examples": [
+        {
+          "input": "select * from users where id=1",
+          "output": "SELECT *\nFROM users\nWHERE id = 1"
+        }
+      ],
+      "icon": "database",
+      "color": "#3B82F6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter SQL code here...",
+        "label": "SQL Input",
+        "rows": 10
+      },
+      "optionsConfig": [
+        {
+          "id": "indent",
+          "type": "number",
+          "default": 2,
+          "min": 1,
+          "max": 8,
+          "label": "Indent Size"
+        },
+        {
+          "id": "compress",
+          "type": "boolean",
+          "default": false,
+          "label": "Compress"
+        }
+      ],
+      "apiEndpoint": "/api/code-tools/sql-formatter"
+    },
+    {
+      "id": "javascript-minifier",
+      "slug": "javascript-minifier",
+      "name": "JavaScript Minifier",
+      "subCategoryId": "code-tools",
+      "description": "Minify and beautify JavaScript code",
+      "keywords": ["javascript", "minify", "compress", "beautify", "js"],
+      "tips": "Paste your JavaScript code to minify or beautify it. Reduces file size for production.",
+      "examples": [
+        {
+          "input": "const hello = () => { console.log('Hello'); };",
+          "output": "const hello=()=>{console.log('Hello')};"
+        }
+      ],
+      "icon": "braces",
+      "color": "#F59E0B",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter JavaScript code...",
+        "label": "JavaScript Input",
+        "rows": 10
+      },
+      "optionsConfig": [
+        {
+          "id": "minify",
+          "type": "boolean",
+          "default": true,
+          "label": "Minify"
+        }
+      ],
+      "apiEndpoint": "/api/code-tools/javascript-minifier"
+    },
+    {
+      "id": "base64-encoder",
+      "slug": "base64-encoder",
+      "name": "Base64 Encoder/Decoder",
+      "subCategoryId": "encoding",
+      "description": "Encode and decode Base64 text and strings",
+      "keywords": ["base64", "encode", "decode", "encoding"],
+      "tips": "Convert text to Base64 encoding or decode Base64 to plain text.",
+      "examples": [
+        {
+          "input": "Hello World",
+          "output": "SGVsbG8gV29ybGQ="
+        }
+      ],
+      "icon": "code",
+      "color": "#8B5CF6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter text to encode/decode...",
+        "label": "Input Text",
+        "rows": 8
+      },
+      "optionsConfig": [
+        {
+          "id": "mode",
+          "type": "select",
+          "options": ["encode", "decode"],
+          "default": "encode",
+          "label": "Operation"
+        }
+      ],
+      "apiEndpoint": "/api/encoding/base64-encoder"
+    },
+    {
+      "id": "url-encoder",
+      "slug": "url-encoder",
+      "name": "URL Encoder/Decoder",
+      "subCategoryId": "encoding",
+      "description": "Encode and decode URLs and query parameters",
+      "keywords": ["url", "encode", "decode", "urlencode"],
+      "tips": "Convert special characters in URLs to safe encoding format or decode encoded URLs.",
+      "examples": [
+        {
+          "input": "hello world & special",
+          "output": "hello%20world%20%26%20special"
+        }
+      ],
+      "icon": "link",
+      "color": "#8B5CF6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter URL or query string...",
+        "label": "Input URL",
+        "rows": 8
+      },
+      "optionsConfig": [
+        {
+          "id": "mode",
+          "type": "select",
+          "options": ["encode", "decode"],
+          "default": "encode",
+          "label": "Operation"
+        }
+      ],
+      "apiEndpoint": "/api/encoding/url-encoder"
+    },
+    {
+      "id": "md5-generator",
+      "slug": "md5-generator",
+      "name": "MD5 Hash Generator",
+      "subCategoryId": "encoding",
+      "description": "Generate MD5 hashes for text or files",
+      "keywords": ["md5", "hash", "generator", "checksum"],
+      "tips": "Paste text to generate its MD5 hash value. Useful for file verification and security.",
+      "examples": [
+        {
+          "input": "password123",
+          "output": "482c811da5d5b4bc6d497ffa98491e38"
+        }
+      ],
+      "icon": "shield",
+      "color": "#8B5CF6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter text to hash...",
+        "label": "Input Text",
+        "rows": 8
+      },
+      "optionsConfig": [],
+      "apiEndpoint": "/api/encoding/md5-generator"
+    },
+    {
+      "id": "password-generator",
+      "slug": "password-generator",
+      "name": "Strong Password Generator",
+      "subCategoryId": "password-tools",
+      "description": "Generate strong and random passwords",
+      "keywords": ["password", "generator", "random", "secure", "strong"],
+      "tips": "Generate secure passwords with customizable length and character types. Copy with one click.",
+      "examples": [
+        {
+          "input": "Length: 16",
+          "output": "K9xR#mL2@pQ5vN8$"
+        }
+      ],
+      "icon": "lock",
+      "color": "#EF4444",
+      "inputConfig": {
+        "type": "number",
+        "placeholder": "16",
+        "label": "Password Length",
+        "min": 8,
+        "max": 64,
+        "default": 16
+      },
+      "optionsConfig": [
+        {
+          "id": "uppercase",
+          "type": "boolean",
+          "default": true,
+          "label": "Include uppercase letters"
+        },
+        {
+          "id": "lowercase",
+          "type": "boolean",
+          "default": true,
+          "label": "Include lowercase letters"
+        },
+        {
+          "id": "numbers",
+          "type": "boolean",
+          "default": true,
+          "label": "Include numbers"
+        },
+        {
+          "id": "symbols",
+          "type": "boolean",
+          "default": true,
+          "label": "Include symbols"
+        }
+      ],
+      "apiEndpoint": "/api/password-tools/password-generator"
+    },
+    {
+      "id": "regex-tester",
+      "examples": [
+        {
+          "input": "\\d+",
+          "output": "Matches: 123, 456"
+        },
+        {
+          "input": "/(\\d+)/g",
+          "output": "Matches: 123 (group1=123), 456 (group1=456)"
+        },
+        {
+          "input": "/hello/i",
+          "output": "Matches: Hello, hello (case-insensitive)",
+          "options": { "caseInsensitive": true, "global": true }
+        },
+        {
+          "input": "/\\b\\w+@\\w+\\.\\w+\\b/g",
+          "output": "Matches: support@example.com",
+          "options": { "global": true }
+        },
+        {
+          "input": "/(?<=\\$)\\d+/g",
+          "output": "Matches: 123, 45 (positive lookbehind for $)",
+          "options": { "global": true }
+        },
+        {
+          "input": "/[A-Za-z]{2,}/g",
+          "output": "Matches: AB, xy (letters, 2+ chars)"
+        }
+      ],
+      "slug": "regex-tester",
+      "name": "Regex Tester",
+      "subCategoryId": "code-tools",
+      "description": "Online Regex Tester — Test JavaScript regular expressions against text. Supports inline flags (/pattern/flags), global (g), case-insensitive (i), capture groups, lookahead/lookbehind, and returns match details with group captures and indices.",
+      "keywords": ["regex", "regular expression", "test", "pattern", "match", "regex tester", "online regex tester", "regex flags", "capture groups", "regex groups", "javascript regex", "regex lookahead", "regex lookbehind"],
+      "tips": "How to use (step-by-step):\n1) Enter a regex pattern in the input box. You can write either a plain pattern (e.g. `\\d+`) or use JavaScript-style notation with flags: `/pattern/flags` (e.g. `/hello/i` for case-insensitive).\n2) Provide the text to test in the 'Test Text' option (defaults provided). The tool shows all matches, their start indices, and any capture groups (`group1`, `group2`, ...).\n3) Toggle the options: **Global flag (g)** to find all occurrences, **Case insensitive (i)** to ignore case. Flags provided inline in `/pattern/flags` are merged with the options panel.\n4) Use capture groups with parentheses `( )` to extract submatches — captured groups appear in separate columns in results.\n5) Use advanced JavaScript regex features: lookahead `(?=...)`, lookbehind `(?<=...)`, character classes `[A-Za-z]`, quantifiers `{n,m}`, anchors `^` and `$`, and Unicode escapes where supported.\n6) Common examples: digits `\\d+`, emails `\\b\\w+@\\w+\\.\\w+\\b`, and named or positional groups.\nReferences & resources: MDN RegExp docs (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp), Regular-Expressions.info (https://www.regular-expressions.info/), and interactive testers (https://regex101.com/).\nSEO tip: this tool is an 'online regex tester' and 'regular expression tester online' for JavaScript developers — useful for quick debugging, extracting capture groups, testing flags and patterns.",
+      "references": [
+        "MDN RegExp docs: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp",
+        "Regular-Expressions.info: https://www.regular-expressions.info/",
+        "Interactive tester: https://regex101.com/"
+      ],
+      "highlights": ["online regex tester", "regular expression tester", "JavaScript regex", "capture groups", "regex flags", "global match", "case-insensitive", "lookahead", "lookbehind"],
+      "icon": "zap",
+      "color": "#3B82F6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter regular expression pattern...",
+        "label": "Regex Pattern",
+        "rows": 4
+      },
+      "optionsConfig": [
+        {
+          "id": "testText",
+          "type": "textarea",
+          "placeholder": "Enter text to test...",
+          "label": "Test Text",
+          "rows": 6,
+          "default": "Sample text 123 for testing"
+        },
+        {
+          "id": "global",
+          "type": "boolean",
+          "default": true,
+          "label": "Global flag (g)"
+        },
+        {
+          "id": "caseInsensitive",
+          "type": "boolean",
+          "default": false,
+          "label": "Case insensitive flag (i)"
+        }
+      ],
+      "apiEndpoint": "/api/code-tools/regex-tester"
+    },
+    {
+      "id": "character-counter",
+      "examples": [
+        {
+          "input": "Hello World",
+          "output": "Characters: 11, Words: 2, Lines: 1"
+        }
+      ],
+      "slug": "character-counter",
+      "name": "Character Counter",
+      "subCategoryId": "daily-life",
+      "description": "Count characters, words, lines, and paragraphs in text",
+      "keywords": ["character", "counter", "word count", "statistics"],
+      "tips": "Paste text to see detailed statistics including character count, word count, and more.",
+      "icon": "list",
+      "color": "#F59E0B",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter or paste text here...",
+        "label": "Text Input",
+        "rows": 10
+      },
+      "optionsConfig": [
+        {
+          "id": "excludeSpaces",
+          "type": "boolean",
+          "default": false,
+          "label": "Exclude spaces from character count"
+        }
+      ],
+      "examples": [
+        {
+          "input": "Count: 1, Version: v4",
+          "output": "550e8400-e29b-41d4-a716-446655440000"
+        }
+      ],
+      "apiEndpoint": "/api/daily-life/character-counter"
+    },
+    {
+      "id": "uuid-generator",
+      "slug": "uuid-generator",
+      "name": "UUID Generator",
+      "subCategoryId": "daily-life",
+      "description": "Generate UUID and GUID identifiers",
+      "keywords": ["uuid", "guid", "generator", "identifier"],
+      "tips": "Generate unique UUIDs (v4 and v5) for your projects. Supports batch generation.",
+      "icon": "hash",
+      "color": "#F59E0B",
+      "inputConfig": {
+        "type": "number",
+        "placeholder": "1",
+        "label": "Number of UUIDs",
+        "min": 1,
+        "max": 100,
+        "default": 1
+      },
+      "optionsConfig": [
+        {
+          "id": "version",
+          "type": "select",
+          "options": ["v4", "v5"],
+          "default": "v4",
+          "label": "UUID Version"
+        },
+        {
+          "id": "uppercase",
+          "type": "boolean",
+          "default": false,
+          "label": "Uppercase"
+        }
+      ],
+      "apiEndpoint": "/api/daily-life/uuid-generator"
+    },
+    {
+      "id": "qrcode-generator",
+      "slug": "qrcode-generator",
+      "name": "QR Code Generator",
+      "subCategoryId": "encoding",
+      "description": "Generate QR codes online with customizable options",
+      "keywords": ["qrcode", "qr", "barcode", "generator", "encoder"],
+      "tips": "Enter text or URL to generate QR codes. Customize size, error correction level, and download as image.",
+      "icon": "square",
+      "color": "#8B5CF6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter text, URL, or contact info...",
+        "label": "QR Code Content",
+        "rows": 3
+      },
+      "optionsConfig": [
+        {
+          "id": "size",
+          "type": "number",
+          "default": 200,
+          "min": 100,
+          "max": 500,
+          "label": "QR Code Size (px)"
+        },
+        {
+          "id": "errorCorrection",
+          "type": "select",
+          "options": ["L", "M", "Q", "H"],
+          "default": "M",
+          "label": "Error Correction Level"
+        },
+        {
+          "id": "format",
+          "type": "select",
+          "options": ["png", "jpg", "svg"],
+          "default": "png",
+          "label": "Output Format"
+        }
+      ],
+      "apiEndpoint": "/api/encoding/qrcode-generator"
+    },
+    {
+      "id": "csharp-formatter",
+      "slug": "csharp-formatter",
+      "name": "C# Code Formatter",
+      "subCategoryId": "code-tools",
+      "description": "Format and beautify C# code online",
+      "keywords": ["csharp", "c#", "formatter", "beautify", "code"],
+      "tips": "Paste your C# code to format it automatically. Supports classes, methods, namespaces, and LINQ.",
+      "icon": "braces",
+      "color": "#3B82F6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter C# code here...",
+        "label": "C# Code Input",
+        "rows": 12
+      },
+      "optionsConfig": [
+        {
+          "id": "indent",
+          "type": "number",
+          "default": 4,
+          "min": 1,
+          "max": 8,
+          "label": "Indent Size"
+        },
+        {
+          "id": "indentStyle",
+          "type": "select",
+          "options": ["space", "tab"],
+          "default": "space",
+          "label": "Indent Style"
+        }
+      ],
+      "apiEndpoint": "/api/code-tools/csharp-formatter"
+    },
+    {
+      "id": "java-formatter",
+      "slug": "java-formatter",
+      "name": "Java Code Formatter",
+      "subCategoryId": "code-tools",
+      "description": "Format and beautify Java code online",
+      "keywords": ["java", "formatter", "beautify", "code", "indent"],
+      "tips": "Paste your Java code to format it. Supports classes, methods, generics, and annotations.",
+      "icon": "braces",
+      "color": "#EC6301",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter Java code here...",
+        "label": "Java Code Input",
+        "rows": 12
+      },
+      "optionsConfig": [
+        {
+          "id": "indent",
+          "type": "number",
+          "default": 4,
+          "min": 1,
+          "max": 8,
+          "label": "Indent Size"
+        },
+        {
+          "id": "indentStyle",
+          "type": "select",
+          "options": ["space", "tab"],
+          "default": "space",
+          "label": "Indent Style"
+        }
+      ],
+      "apiEndpoint": "/api/code-tools/java-formatter"
+    },
+    {
+      "id": "unix-timestamp",
+      "slug": "unix-timestamp",
+      "name": "Unix Timestamp Converter",
+      "subCategoryId": "encoding",
+      "description": "Convert between Unix timestamps and human-readable dates",
+      "keywords": ["unix", "timestamp", "converter", "time", "epoch"],
+      "tips": "Convert Unix timestamp to date/time or vice versa. Supports different time zones.",
+      "icon": "clock",
+      "color": "#8B5CF6",
+      "inputConfig": {
+        "type": "text",
+        "placeholder": "Enter timestamp or date...",
+        "label": "Input",
+        "default": ""
+      },
+      "optionsConfig": [
+        {
+          "id": "mode",
+          "type": "select",
+          "options": ["timestamp_to_date", "date_to_timestamp"],
+          "default": "timestamp_to_date",
+          "label": "Conversion Mode"
+        },
+        {
+          "id": "timezone",
+          "type": "select",
+          "options": ["UTC", "GMT+8", "GMT-5", "GMT-8"],
+          "default": "UTC",
+          "label": "Time Zone"
+        },
+        {
+          "id": "unit",
+          "type": "select",
+          "options": ["seconds", "milliseconds"],
+          "default": "seconds",
+          "label": "Timestamp Unit"
+        }
+      ],
+      "apiEndpoint": "/api/encoding/unix-timestamp"
+    },
+    {
+      "id": "chinese-converter",
+      "slug": "chinese-converter",
+      "name": "Chinese Character Converter",
+      "subCategoryId": "encoding",
+      "description": "Convert between Traditional and Simplified Chinese characters",
+      "keywords": ["chinese", "converter", "traditional", "simplified", "conversion"],
+      "tips": "Convert Traditional Chinese to Simplified or vice versa instantly.",
+      "icon": "type",
+      "color": "#8B5CF6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter Chinese text...",
+        "label": "Chinese Text",
+        "rows": 8
+      },
+      "optionsConfig": [
+        {
+          "id": "mode",
+          "type": "select",
+          "options": ["simplified_to_traditional", "traditional_to_simplified"],
+          "default": "traditional_to_simplified",
+          "label": "Conversion Direction"
+        }
+      ],
+      "apiEndpoint": "/api/encoding/chinese-converter"
+    },
+    {
+      "id": "encoding-converter",
+      "slug": "encoding-converter",
+      "name": "Encoding Converter",
+      "subCategoryId": "encoding",
+      "description": "Convert text between different character encodings",
+      "keywords": ["encoding", "converter", "utf-8", "ascii", "gbk"],
+      "tips": "Convert text between UTF-8, ASCII, GBK, and other encodings.",
+      "icon": "shuffle",
+      "color": "#8B5CF6",
+      "inputConfig": {
+        "type": "textarea",
+        "placeholder": "Enter text to convert...",
+        "label": "Text Input",
+        "rows": 8
+      },
+      "optionsConfig": [
+        {
+          "id": "fromEncoding",
+          "type": "select",
+          "options": ["UTF-8", "ASCII", "GBK", "GB2312", "Big5"],
+          "default": "UTF-8",
+          "label": "From Encoding"
+        },
+        {
+          "id": "toEncoding",
+          "type": "select",
+          "options": ["UTF-8", "ASCII", "GBK", "GB2312", "Big5"],
+          "default": "UTF-8",
+          "label": "To Encoding"
+        }
+      ],
+      "apiEndpoint": "/api/encoding/encoding-converter"
+    },
+    {
+      "id": "rgb-color-generator",
+      "slug": "rgb-color-generator",
+      "name": "RGB Color Generator",
+      "subCategoryId": "webmaster",
+      "description": "Generate and convert RGB colors to various formats",
+      "keywords": ["rgb", "color", "generator", "hex", "hsl"],
+      "tips": "Generate colors, convert between RGB/Hex/HSL formats, and copy color codes.",
+      "icon": "palette",
+      "color": "#10B981",
+      "inputConfig": {
+        "type": "text",
+        "placeholder": "RGB(255, 100, 50) or #FF6432 or HSL(20, 100%, 60%)",
+        "label": "Color Input",
+        "default": ""
+      },
+      "optionsConfig": [
+        {
+          "id": "colorType",
+          "type": "select",
+          "options": ["rgb", "hex", "hsl"],
+          "default": "rgb",
+          "label": "Input Type"
+        },
+        {
+          "id": "outputFormats",
+          "type": "select",
+          "options": ["all", "rgb", "hex", "hsl"],
+          "default": "all",
+          "label": "Show Formats"
+        }
+      ],
+      "apiEndpoint": "/api/webmaster/rgb-color-generator"
+    },
+    {
+      "id": "robots-generator",
+      "slug": "robots-generator",
+      "name": "Robots.txt Generator",
+      "subCategoryId": "webmaster",
+      "description": "Generate robots.txt files for search engine crawlers",
+      "keywords": ["robots", "robotstxt", "seo", "crawler", "disallow"],
+      "tips": "Create and customize robots.txt files to control search engine crawlers.",
+      "icon": "zap",
+      "color": "#10B981",
+      "inputConfig": {
+        "type": "text",
+        "placeholder": "Enter domain (e.g., example.com)",
+        "label": "Website Domain",
+        "default": ""
+      },
+      "optionsConfig": [
+        {
+          "id": "disallowPaths",
+          "type": "textarea",
+          "placeholder": "/admin\n/private\n/*.php",
+          "label": "Disallow Paths (one per line)",
+          "rows": 5,
+          "default": ""
+        },
+        {
+          "id": "allowPaths",
+          "type": "textarea",
+          "placeholder": "/public",
+          "label": "Allow Paths (one per line)",
+          "rows": 3,
+          "default": ""
+        },
+        {
+          "id": "crawlDelay",
+          "type": "number",
+          "min": 0,
+          "max": 60,
+          "default": 0,
+          "label": "Crawl Delay (seconds)"
+        }
+      ],
+      "apiEndpoint": "/api/webmaster/robots-generator"
+    },
+    {
+      "id": "ico-generator",
+      "slug": "ico-generator",
+      "name": "ICO Icon Generator",
+      "subCategoryId": "webmaster",
+      "description": "Convert images to ICO format for favicons and icons",
+      "keywords": ["ico", "icon", "favicon", "generator", "image"],
+      "tips": "Upload an image and convert it to ICO format. Supports multiple sizes for different devices.",
+      "icon": "image",
+      "color": "#10B981",
+      "inputConfig": {
+        "type": "file",
+        "placeholder": "Upload image (PNG, JPG, GIF)",
+        "label": "Image File",
+        "accept": "image/*"
+      },
+      "optionsConfig": [
+        {
+          "id": "sizes",
+          "type": "select",
+          "options": ["16", "32", "64", "128", "256", "all"],
+          "default": "all",
+          "label": "Icon Size(s)"
+        },
+        {
+          "id": "quality",
+          "type": "number",
+          "min": 60,
+          "max": 100,
+          "default": 85,
+          "label": "Quality (%)"
+        }
+      ],
+      "apiEndpoint": "/api/webmaster/ico-generator"
+    }
+  ]
+}

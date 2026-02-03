@@ -1,0 +1,83 @@
+{
+  "mainCategories": [
+    {
+      "id": "developer",
+      "label": "Developer Tools",
+      "slug": "developer",
+      "order": 1,
+      "description": "Essential tools for developers and programmers",
+      "icon": "code",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "webmaster",
+      "label": "Webmaster Tools",
+      "slug": "webmaster",
+      "order": 2,
+      "description": "Tools for webmasters and site builders",
+      "icon": "globe",
+      "color": "#10B981"
+    },
+    {
+      "id": "life",
+      "label": "Life Tools",
+      "slug": "life",
+      "order": 3,
+      "description": "Everyday utility tools",
+      "icon": "heart",
+      "color": "#F59E0B"
+    }
+  ],
+  "subCategories": [
+    {
+      "id": "code-tools",
+      "label": "Code Tools",
+      "parentId": "developer",
+      "slug": "code-tools",
+      "order": 1,
+      "description": "Code formatting, minification, and beautification",
+      "icon": "code-square",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "encoding",
+      "label": "Encoding & Conversion",
+      "parentId": "developer",
+      "slug": "encoding",
+      "order": 2,
+      "description": "Encode, decode, and convert between formats",
+      "icon": "shuffle",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "color-tools",
+      "label": "Color Tools",
+      "parentId": "developer",
+      "slug": "color-tools",
+      "order": 3,
+      "description": "Color generation and conversion tools",
+      "icon": "palette",
+      "color": "#EC4899"
+    },
+    {
+      "id": "password-tools",
+      "label": "Password Tools",
+      "parentId": "webmaster",
+      "slug": "password-tools",
+      "order": 1,
+      "description": "Generate and validate passwords",
+      "icon": "lock",
+      "color": "#EF4444"
+    },
+    {
+      "id": "daily-life",
+      "label": "Daily Life Query",
+      "parentId": "life",
+      "slug": "daily-life",
+      "order": 1,
+      "description": "Useful everyday utility tools",
+      "icon": "list",
+      "color": "#F59E0B"
+    }
+  ]
+}
